@@ -34,7 +34,7 @@ I am a **Computer Engineer, Technical Project Lead, and Software Solutions Archi
 
 I lead cross-functional remote teams from **discovery and technical scoping to production deployment** — delivering enterprise **ERP/accounting platforms**, **multi-tenant web and mobile applications**, and **production AI systems** (RAG pipelines, real-time WebRTC voice agents, and workflow automation).
 
-- 📍 **Location:** Cairo, Egypt | Open to Relocation &amp; Remote (MENA, GCC &amp; Global)
+- 📍 **Location:** Yemeni • Based in Cairo, Egypt | Open to Relocation &amp; Remote (MENA, GCC &amp; Global)
 - 🏢 **Current Role:** Technical Project Lead &amp; AI Architect at **Codense Software Solutions**
 - 🎓 **Education:** B.Sc. in Computer Engineering — **Hadramout University** (2017–2022)
 - 📚 **Author:** 2 published technical books on **Enterprise ERP Architecture** &amp; **Forward-Deployed AI Engineering**
@@ -84,8 +84,8 @@ I lead cross-functional remote teams from **discovery and technical scoping to p
 | **[Shouf Aqar](https://shoufaqar.com/)**<br>*(PropTech Virtual Tours &amp; Voice AI)* | Project Lead &amp; Full-Stack | `Nuxt 4` `Vue 3` `TypeScript` `Supabase` `WebGL` `LiveKit` | Led delivery roadmap for **360° virtual tours + WebRTC AI voice agents**, RLS media security, and **35% faster** interactive load speed. |
 | **[Mashhad 3D (مشهد 3D)](https://mashhad3d.codensesoft.com/)**<br>*(3D Product Design &amp; Video Automation)* | AI &amp; 3D Automation Developer | `Python` `MCP` `Blender (bpy)` | Automates **3D product designs and promotional videos for e-commerce stores** by connecting AI workflows to Blender via the Model Context Protocol (MCP). |
 | **[Dr. Ehab Said Portfolio](https://dr-ehabsaid.com/)**<br>*(Bilingual Healthcare Website)* | Full-Stack Developer &amp; Lead | `AR/EN` `RTL/LTR` `Dark/Light Mode` `Booking UX` | Responsive bilingual website for **SPL Ehab Said (Future Kids Center)** with dark/light mode, services showcase, and direct appointment booking. |
-| **Autonomous ATS &amp; AI Screening Engine** | Python &amp; AI Engineer | `Python` `n8n` `JSON Schema` `LLM Evals` | Automated CV parsing, rubric-based ranking &amp; candidate notifications — **cutting initial screening overhead by 70%+**. |
-| **Enterprise Conversational &amp; Telephony Voice Agent** | AI Systems Architect | `Python` `SIP/Twilio` `LiveKit` `n8n` `RAG` `STT/TTS` | Real-time bilingual (AR/EN) voice &amp; chat agents handling customer support and CRM scheduling with hallucination guardrails. |
+| **[Autonomous ATS &amp; AI Screening Engine](https://www.youtube.com/watch?v=2ZXjiULG1fM)** | Python &amp; AI Engineer | `Python` `n8n` `JSON Schema` `LLM Evals` | Automated CV parsing, rubric-based ranking &amp; candidate notifications — **cutting initial screening overhead by 70%+**. |
+| **[Enterprise Conversational &amp; Telephony Voice Agent](https://www.youtube.com/watch?v=lVxEeR6HF6c)** | AI Systems Architect | `Python` `SIP/Twilio` `LiveKit` `n8n` `RAG` `STT/TTS` | Real-time bilingual (AR/EN) voice &amp; chat agents handling customer support and CRM scheduling with hallucination guardrails. |
 | **[Naqa (نقاء)](https://www.linkedin.com/posts/wegdan-mohammed-al-shaibani-666426147_aevaeuaeqabraepaesaenaehaesaepaeuaepaes-aepaesaesaeuaeqaeyaerabraepaesaeyaeraeyaer-activity-7437974027161362432-aJ4_)**<br>*(Chromium Productivity Extension)* | Lead Developer &amp; Architect | `Manifest V3` `JavaScript` `declarativeNetRequest` `CI/CD` | Zero-latency network telemetry filtering &amp; DOM control extension with automated regression testing and Web Store releases. |
 | **[Offline-First Barcode Billing App](https://www.linkedin.com/posts/wegdan-mohammed-al-shaibani-666426147_aeraewaexaeyaeuaebabraesaesaevaesaewaesabraepaesaeqaezaetaeuaeyaer-activity-7470621291117547520-EKw2)** | Mobile Engineer | `Flutter` `Dart` `SQLite` `PDF/QR` | Retail invoicing &amp; inventory app with **&lt;0.5s barcode scan latency**, automatic backups, and instant PDF receipts. |
 
@@ -172,7 +172,7 @@ I lead cross-functional remote teams from **discovery and technical scoping to p
 
 أتولى قيادة الفرق التقنية متعددة التخصصات عن بُعد، وتحويل متطلبات الأعمال المعقدة (المالية، الموارد البشرية، العمليات) إلى **خرائط طريق تقنية قابلة للتنفيذ**، وبناء أنظمة مؤسسية تشمل **منصات ERP والمحاسبة**، وتطبيقات الويب والجوال متعددة المستأجرين، و**حلول الذكاء الاصطناعي الإنتاجية** (RAG، الوكلاء الصوتيين عبر WebRTC، وأتمتة سير العمل عبر n8n).
 
-- 📍 **الموقع:** القاهرة، مصر | متاح للعمل عن بُعد أو الانتقال (الشرق الأوسط، الخليج، وعالمياً)
+- 📍 **الموقع:** يمني • مقيم في القاهرة، مصر | متاح للعمل عن بُعد أو الانتقال (الشرق الأوسط، الخليج، وعالمياً)
 - 🏢 **الدور الحالي:** قائد مشاريع تقنية ومهندس ذكاء اصطناعي في **Codense Software Solutions**
 - 🎓 **التعليم:** بكالوريوس هندسة حاسوب — **جامعة حضرموت** (2017–2022)
 - 📚 **التأليف:** مؤلف لكتابين تقنيين منشورين في **معمارية أنظمة المحاسبة وERP** و**هندسة النشر الميداني للذكاء الاصطناعي**
@@ -200,8 +200,8 @@ I lead cross-functional remote teams from **discovery and technical scoping to p
 | **[منصة شوف عقار (Shouf Aqar)](https://shoufaqar.com/)**<br>*(جولات افتراضية ووكلاء صوت ذكيون)* | قائد مشروع ومطور Full-Stack | `Nuxt 4` `Vue 3` `TypeScript` `Supabase` `WebGL` `LiveKit` | قيادة تسليم منصة جولات 360° بمكالمات WebRTC وأمان RLS، مع **تحسين سرعة التحميل بنسبة 35%**. |
 | **[مشهد 3D (Mashhad 3D)](https://mashhad3d.codensesoft.com/)**<br>*(تصاميم وفيديوهات منتجات 3D للمتاجر)* | مطور ذكاء اصطناعي وأتمتة 3D | `Python` `MCP` `Blender (bpy)` | يخدم أصحاب المتاجر الإلكترونية في بناء **تصاميم وفيديوهات ثلاثية الأبعاد للمنتجات** عبر ربط Python وبروتوكول MCP مع Blender. |
 | **[موقع SPL إيهاب سعيد](https://dr-ehabsaid.com/)**<br>*(موقع تعريفي طبي ثنائي اللغة)* | مطور ويب وقائد تنفيذ | `AR/EN` `RTL/LTR` `Dark/Light Mode` | موقع متجاوب ثنائي اللغة لمدير **مركز أطفال المستقبل** مع الوضع الداكن والفاتح وعرض الخدمات والحجز المباشر. |
-| **محرك فرز السير الذاتية الذكي (ATS)** | مهندس Python وذكاء اصطناعي | `Python` `n8n` `JSON Schema` `LLM Evals` | أتمتة قراءة وتقييم السير الذاتية وإشعارات المرشحين — **تقليص وقت الفرز الأولي بأكثر من 70%**. |
-| **وكلاء الصوت والمحادثة للمؤسسات**<br>*(Telephony &amp; WebRTC AI Agents)* | مهندس أنظمة ذكاء اصطناعي | `Python` `SIP/Twilio` `LiveKit` `n8n` `RAG` | وكلاء محادثة وصوت ثنائيو اللغة (عربي/إنجليزي) لخدمة العملاء وجدولة CRM مع ضوابط لمنع الهلوسة. |
+| **[محرك فرز السير الذاتية الذكي (ATS)](https://www.youtube.com/watch?v=2ZXjiULG1fM)** | مهندس Python وذكاء اصطناعي | `Python` `n8n` `JSON Schema` `LLM Evals` | أتمتة قراءة وتقييم السير الذاتية وإشعارات المرشحين — **تقليص وقت الفرز الأولي بأكثر من 70%**. |
+| **[وكلاء الصوت والمحادثة للمؤسسات](https://www.youtube.com/watch?v=lVxEeR6HF6c)**<br>*(Telephony &amp; WebRTC AI Agents)* | مهندس أنظمة ذكاء اصطناعي | `Python` `SIP/Twilio` `LiveKit` `n8n` `RAG` | وكلاء محادثة وصوت ثنائيو اللغة (عربي/إنجليزي) لخدمة العملاء وجدولة CRM مع ضوابط لمنع الهلوسة. |
 | **[إضافة نقاء (Naqa)](https://www.linkedin.com/posts/wegdan-mohammed-al-shaibani-666426147_aevaeuaeqabraepaesaenaehaesaepaeuaepaes-aepaesaesaeuaeqaeyaerabraepaesaeyaeraeyaer-activity-7437974027161362432-aJ4_)**<br>*(إضافة كروم عالية الأداء)* | مطور رئيسي ومصمم معمارية | `Manifest V3` `JavaScript` `declarativeNetRequest` `CI/CD` | تصفية فورية لطلبات الشبكة وتحكم في عناصر الصفحة مع اختبارات آلية وإطلاقات عبر متجر كروم. |
 | **[تطبيق الفوترة والباركود بدون إنترنت](https://www.linkedin.com/posts/wegdan-mohammed-al-shaibani-666426147_aeraewaexaeyaeuaebabraesaesaevaesaewaesabraepaesaeqaezaetaeuaeyaer-activity-7470621291117547520-EKw2)** | مطور تطبيقات جوال | `Flutter` `Dart` `SQLite` `PDF/QR` | إدارة مخزون وفواتير للمتاجر بزمن قراءة باركود **أقل من 0.5 ثانية** وإصدار PDF فوري. |
 
